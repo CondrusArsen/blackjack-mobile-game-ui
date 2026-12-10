@@ -1,10 +1,10 @@
 # Blackjack Mobile Game UI
 
-Paid client project: UX/UI for a mobile mini-game inspired by Blackjack, built around number-guessing, monetization, and a simple but engaging casino-style flow.
+Small freelance order: UX/UI for a mobile mini-game inspired by Blackjack, built around number-guessing, monetization, and a simple but engaging casino-style flow.
 
 ## Scope
 
-Figma design delivered to a client: the full screen flow, exported here as images.
+Figma design for a small client order: the full screen flow, exported here as images.
 
 ## Overview
 
