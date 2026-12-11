@@ -1,10 +1,10 @@
 # Blackjack Mobile Game UI
 
-Small freelance order: UX/UI for a mobile mini-game inspired by Blackjack, built around number-guessing, monetization, and a simple but engaging casino-style flow.
+UX/UI designed by hand in Figma for a mobile mini-game inspired by Blackjack, built around number-guessing, monetization, and a simple but engaging casino-style flow.
 
 ## Scope
 
-Figma design for a small client order: the full screen flow, exported here as images.
+Figma design: the full screen flow, exported here as images.
 
 ## Overview
 
